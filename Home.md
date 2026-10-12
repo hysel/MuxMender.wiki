@@ -9,6 +9,9 @@ download videos, bypass copy protection, or help distribute unauthorized copies.
 
 ## Start here
 
+Public Docker hosting is still being prepared. Use the installation guide for
+setup, but don't assume that a public image tag already exists.
+
 - [Set up the app](https://github.com/hysel/MuxMender/wiki/Installation)
 - [Run your first conversion](https://github.com/hysel/MuxMender/wiki/First-conversion)
 - [Choose quality and size settings](https://github.com/hysel/MuxMender/wiki/Settings)
