@@ -9,15 +9,17 @@ download videos, bypass copy protection, or help distribute unauthorized copies.
 
 ## Start here
 
-The public preview is available as `ghcr.io/hysel/muxmender:20261010-v60`.
+Install the ready-built image **`ghcr.io/hysel/muxmender:stable`** from GitHub
+Container Registry. There is no local image build or conversion script to run.
+After installation, use the browser interface for all video processing.
 Follow the installation guide and start with a small safe-copy run.
 
-- [Set up the app](https://github.com/hysel/MuxMender/wiki/Installation)
-- [Run your first conversion](https://github.com/hysel/MuxMender/wiki/First-conversion)
-- [Choose quality and size settings](https://github.com/hysel/MuxMender/wiki/Settings)
-- [Manage the queue](https://github.com/hysel/MuxMender/wiki/Queue)
-- [Understand results and disk savings](https://github.com/hysel/MuxMender/wiki/Results)
-- [Solve common problems](https://github.com/hysel/MuxMender/wiki/Troubleshooting)
+- [Set up the app](Installation.md)
+- [Run your first conversion](First-conversion.md)
+- [Choose quality and size settings](Settings.md)
+- [Manage the queue](Queue.md)
+- [Understand results and disk savings](Results.md)
+- [Solve common problems](Troubleshooting.md)
 
 For your first run, choose a few videos and **Create smaller copies**. That lets
 you check the results while keeping your originals. When you're comfortable,
