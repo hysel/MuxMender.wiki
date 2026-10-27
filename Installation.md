@@ -60,6 +60,11 @@ secured VPN or an authenticated gateway.
 
 ## Update later
 
+Read the [release notes](https://github.com/hysel/MuxMender/releases) before
+updating. Recent versions also have a **Release notes** link beside the version
+at the bottom of the dashboard. TrueNAS custom-app image update dialogs may not
+show a changelog link, so use GitHub to read about the incoming version.
+
 Pause new starts and let active work finish before updating. Keep your media and
 output mounts, app user, GPU assignment and port settings. Keep the tag set to
 `stable`, check for image updates in TrueNAS, and apply the offered update. Then
