@@ -61,14 +61,6 @@ If the reason is a decoding or preservation error, retrying unchanged settings
 may reproduce it. Include the app version, action, current step and sanitized
 error text when reporting a problem. Don't publish private file paths or video names.
 
-Conflicting video timestamps need separate attention. The app keeps the original
-when it cannot preserve the presentation timeline; it won't silently retime the
-movie to make a conversion pass. This is different from a supported variable
-frame rate.
-
-An existing audio decoding warning may allow conversion when the compressed
-audio and timing can be preserved exactly. See [audio warnings](Results#warnings-about-original-audio).
-
 ## Cancel was clicked, but the video still appears
 
 Cancelled attempts remain in history. Check its current state rather than the
@@ -85,3 +77,17 @@ recover interrupted replacements.
 Old release downloads and development test files are separate from your library.
 They can be reviewed after an update is working, but keep a known-good rollback
 image. Avoid broad Docker cleanup commands on a server that runs other apps.
+## Conflicting video timestamps
+
+If a result says the source has conflicting video timestamps, some pictures
+share a playback time or are scheduled out of order. MuxMender keeps
+the original because conversion would require changing that timing. This is
+different from a variable frame rate, which is supported.
+
+A short check near the end can catch these conflicts before a full encode.
+Files that pass that check still need complete validation; it does not inspect
+the whole timeline.
+
+Retrying the same file will not repair its timestamps. Use a source copy with
+correct timing. MuxMender does not silently rebuild the timeline or shift the
+video against its audio.
