@@ -16,6 +16,8 @@ clone this repository, build on TrueNAS or run a release script. After installat
 select files, choose settings, manage the queue and review results in the browser.
 Maintainers run release checks separately. You do not need research containers,
 qualification scripts or administrator helper commands for everyday use.
+GPU inspection compatibility is checked automatically inside the app. Keep the
+output storage persistent so saved checks and job history survive upgrades.
 
 ## What you need
 
@@ -60,11 +62,6 @@ secured VPN or an authenticated gateway.
 
 ## Update later
 
-Read the [release notes](https://github.com/hysel/MuxMender/releases) before
-updating. Recent versions also have a **Release notes** link beside the version
-at the bottom of the dashboard. TrueNAS custom-app image update dialogs may not
-show a changelog link, so use GitHub to read about the incoming version.
-
 Pause new starts and let active work finish before updating. Keep your media and
 output mounts, app user, GPU assignment and port settings. Keep the tag set to
 `stable`, check for image updates in TrueNAS, and apply the offered update. Then
@@ -90,6 +87,15 @@ No registry login is required. Read the
 before installing; the image uses Linux amd64 with NVIDIA GPU access, even when
 the host runs Windows. See the README for Windows setup and qualification limits.
 Numbered release tags remain available for pinning or rollback.
+
+## What changed in an update?
+
+Choose **Release notes** beside the version at the bottom of MuxMender to read
+about your installed version. Before updating, open
+[GitHub releases](https://github.com/hysel/MuxMender/releases) and read the notes
+for the new version. They cover features, fixes, performance changes, required
+steps and known issues. TrueNAS custom-app image updates may not show this link
+in their own update dialog.
 
 The release includes `compose.release.yaml`. Replace every `REPLACE_*` value
 with your own settings and use `stable` for `REPLACE_RELEASE_VERSION`.
