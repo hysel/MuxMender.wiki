@@ -1,5 +1,7 @@
 # Understand results and disk savings
 
+This guide includes v70 features. Earlier releases may have fewer options or result details.
+
 Results tells you what happened to each video and why. The latest attempt is
 shown first; details keep earlier attempts available.
 
@@ -71,7 +73,7 @@ validation and, when selected, replacement. A percentage describes the current
 stage. **100% on one stage isn't 100% of the whole job.** Time estimates also
 refer to the current stage unless explicitly stated otherwise.
 
-The app shows **Working…** when
+The app shows **Workingâ€¦** when
 a check cannot report a percentage, or **Waiting** when it has not started.
 The card explains the current task and shows how long that check has been
 running. A moving bar without a percentage shows activity, not estimated
@@ -96,3 +98,10 @@ The app removes eligible temporary artifacts after verified replacement and
 keeps compact history and receipts. Safe-copy outputs stay available for you.
 Interrupted work and unresolved recovery files may need attention rather than
 automatic deletion. Don't manually sweep an active job's folder.
+
+A full-file estimate compares sample compression ratios with measured output
+rates, and shows the larger estimate to avoid overstating savings. It is still a
+prediction.
+Different scenes can compress differently. It is shown separately from the
+actual size measured after a complete encode. Covers and attachments can make a
+rate estimate misleading, so some results retain a sample-only estimate.
