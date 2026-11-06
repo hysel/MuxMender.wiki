@@ -1,6 +1,6 @@
 # Choose quality and size settings
 
-This guide includes v70 features. Earlier releases may have fewer options or result details.
+This guide includes v71 features. Earlier releases may have fewer options or result details.
 
 You don't need to tune every setting. Automatic encoding, original resolution
 and Balanced quality are a useful starting point.
@@ -10,6 +10,11 @@ and Balanced quality are a useful starting point.
 **Automatic** tries suitable encoders available on your GPU and compares the
 results. It selects a smaller candidate only when it meets your chosen checks.
 It doesn't quietly fall back to a slow CPU encoder or lower your quality setting.
+
+It checks smaller candidates first. Once one passes, larger alternatives can
+avoid further testing when they cannot improve the existing size or speed
+choice. An untested alternative is never treated as passing. The selected copy
+still needs full output validation before replacement.
 
 A codec name alone doesn't tell you whether a file can shrink. An older H.264
 file may already be compact; a newer codec may still have room to improve.
@@ -31,9 +36,9 @@ deliberately lose detail to make smaller viewing copies:
 
 | Preset | Maximum dimensions | Video bitrate ceiling |
 | --- | --- | --- |
-| 1080p TV | 1920 Ã— 1080 | 8 Mbps |
-| 720p | 1280 Ã— 720 | 4 Mbps |
-| 480p | 854 Ã— 480 | 1.5 Mbps |
+| 1080p TV | 1920 × 1080 | 8 Mbps |
+| 720p | 1280 × 720 | 4 Mbps |
+| 480p | 854 × 480 | 1.5 Mbps |
 
 The picture keeps its shape; these are bounds, not a promise to stretch every
 video to those dimensions. Audio can make the total bitrate higher.
@@ -89,7 +94,7 @@ setting change. An inspection already running is allowed to finish.
 
 Use **File creation date** to select all files, files **Created within the last**
 interval, or files **Older than** an interval. Enter an age in minutes, hours,
-days or weeks. For example, **Older than â†’ 2 â†’ Days** leaves recent additions
+days or weeks. For example, **Older than → 2 → Days** leaves recent additions
 alone. The preview shows which files match. Filesystem dates may reflect copying
 rather than when a video was made; files with unavailable creation dates are
 excluded when filtering.
@@ -130,6 +135,11 @@ Per-stage thread counts stay within the tested limits. Container CPU and memory
 limits still apply, and another application's activity can delay new work.
 When capacity falls, running work drains before more work starts. GPU sharing
 can pause supported stages separately when another app needs the GPU.
+
+Supported NVIDIA HDR encodes can use more CPU capacity to keep the encoder fed.
+When a smaller worker pool fits the remaining budget, the app can use it instead
+of waiting for a larger allocation. This changes resource use, not your picture
+quality or preservation requirements.
 
 Resource scheduling does not change the selected quality profile, preservation
 checks or savings target. More active videos is useful only if the batch finishes
