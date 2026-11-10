@@ -164,3 +164,8 @@ fails, is slower, or does not cover the comparison, the app keeps the CPU check.
 This does not stop a video from being converted. Decoding and HDR rendering keep
 their existing settings, and all preservation and replacement checks still apply.
 GPU quality scoring is separate from GPU encoding and GPU inspection.
+
+**Coming in the next update:** For long Dolby Vision videos, the app can first
+compare a short section on the CPU and GPU to choose the faster method. That
+trial does not approve the video. Both complete videos still get checked. The
+app reuses the source render to avoid doing the same work twice.
