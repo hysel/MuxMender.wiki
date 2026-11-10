@@ -1,6 +1,6 @@
 # Choose quality and size settings
 
-This guide includes v71 features. Earlier releases may have fewer options or result details.
+This guide includes v72 features. Earlier releases may have fewer options or result details.
 
 You don't need to tune every setting. Automatic encoding, original resolution
 and Balanced quality are a useful starting point.
@@ -165,7 +165,7 @@ This does not stop a video from being converted. Decoding and HDR rendering keep
 their existing settings, and all preservation and replacement checks still apply.
 GPU quality scoring is separate from GPU encoding and GPU inspection.
 
-**Coming in the next update:** For long Dolby Vision videos, the app can first
+**Available in v72:** For long Dolby Vision videos, the app can first
 compare a short section on the CPU and GPU to choose the faster method. That
 trial does not approve the video. Both complete videos still get checked. The
 app reuses the source render to avoid doing the same work twice.
