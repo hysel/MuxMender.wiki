@@ -1,7 +1,5 @@
 # Understand results and disk savings
 
-This guide includes v70 features. Earlier releases may have fewer options or result details.
-
 Results tells you what happened to each video and why. The latest attempt is
 shown first; details keep earlier attempts available.
 
@@ -73,7 +71,7 @@ validation and, when selected, replacement. A percentage describes the current
 stage. **100% on one stage isn't 100% of the whole job.** Time estimates also
 refer to the current stage unless explicitly stated otherwise.
 
-The app shows **Workingâ€¦** when
+The app shows **Working…** when
 a check cannot report a percentage, or **Waiting** when it has not started.
 The card explains the current task and shows how long that check has been
 running. A moving bar without a percentage shows activity, not estimated
